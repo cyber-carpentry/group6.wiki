@@ -13,4 +13,4 @@ Set of actions:
 ## Tuesday July 23rd, 2019
 
 * Define pipeline and run it in local machine with latest Conda based on https://www.hydroshare.org/resource/50c26ff32a1f461090a36eb0099dad76/data/contents/sadler_JoH_resource_diagram.png
-* Start working on container
+* Start working on the docker
