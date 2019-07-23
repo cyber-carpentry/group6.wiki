@@ -1,5 +1,3 @@
-# Group 6 Workflow
-
 ## Monday July 22nd, 2019
 
 Hydro project goals:
