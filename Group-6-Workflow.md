@@ -18,5 +18,5 @@ Set of actions:
 ## Tuesday July 24th, 2019
 
 * Building docker containers for 3 pipelines (2 parallel, 1 common)
-* Use binder to have an interactive Jupiter notebook instance
+* Use binder to have an executable Jupyter notebook working
 * Play with snakemake
